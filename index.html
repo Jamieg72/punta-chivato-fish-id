@@ -579,7 +579,7 @@ body{
 /* Punta Chivato Fish ID — original, independent fish guide. No catch data is inferred. */
 'use strict';
 // Category artwork can be an illustrative user photo without adding a species or catch record.
-const CATEGORY_PHOTOS = {'Small Fish & Baitfish':'photos/2714c27f-3313-4d2d-899f-1a27f3b05641.jpeg','Snappers':'photos/IMG_8698.jpeg','Groupers & Sea Bass':'photos/IMG_2518.png','Sharks & Rays':'photos/IMG_9216.jpeg','Jacks & Roosterfish':'photos/f6f3d811-891b-406e-9717-c3ae37e1d80a.jpeg','Tunas, Bonitos & Mackerels':'photos/IMG_9239.png'};
+const CATEGORY_PHOTOS = {'Small Fish & Baitfish':'photos/2714c27f-3313-4d2d-899f-1a27f3b05641.jpeg','Snappers':'photos/IMG_0075.jpeg','Groupers & Sea Bass':'photos/IMG_2518.png','Sharks & Rays':'photos/IMG_9216.jpeg','Jacks & Roosterfish':'photos/f6f3d811-891b-406e-9717-c3ae37e1d80a.jpeg','Tunas, Bonitos & Mackerels':'photos/IMG_9239.png'};
 const CATEGORIES = [
   'Jacks & Roosterfish',
   'Groupers & Sea Bass',
@@ -772,8 +772,9 @@ const FISH = [
     other:['Huauchinango','Hauchinango','Pacific Red Snapper','Pargo rojo','Pargo colorado','Pargo Huachinango'],
     category:'Snappers',scientific:null,status:'unconfirmed',
     statusNote:'The photographed red fish was called Huachinango locally. Several Pacific red snapper species share this name; no scientific identification is assumed. Other fish visible in the cooler remain unidentified.',
-    shots:1,idPhoto:'photos/308f053a-2436-4330-8bc0-fc8e7d76be26.jpeg',
-    localPhotos:['photos/308f053a-2436-4330-8bc0-fc8e7d76be26.jpeg'],
+    shots:2,idPhoto:'photos/308f053a-2436-4330-8bc0-fc8e7d76be26.jpeg',
+    localPhotos:['photos/308f053a-2436-4330-8bc0-fc8e7d76be26.jpeg','photos/IMG_0075.jpeg'],
+    catchSlides:[{date:'January 6, 2026',method:'Not reported',weight:null,area:'Punta Chivato / nearby'},{date:'November 30, 2026',method:'Jigging',weight:'6.25 lbs',area:'Punta Chivato / nearby',angler:'Mark Fontenot',fishCount:1}],
     shape:'deep',color:'orange',marking:'plain',tail:'forked',openWater:false,
     features:['Reddish-orange snapper body in the photograph','Relatively deep and compressed body with pointed head','Reddish fins and forked tail','Similar red snappers require closer examination of head, scales and fin shapes for species-level identification'],
     similar:'Pacific red snapper (Lutjanus peru), Colorado snapper (L. colorado) and other Pacific snappers called huachinango.',
@@ -1026,6 +1027,7 @@ function sharePage(){
 
 /* Published additions, newest first. Add new IDs or catches to the front when publishing. */
 const RECENT_ADDITIONS = [
+ {type:'catch',id:'huachinango-pargo',photoIndex:1},
  {type:'catch',id:'yellowtail-jack',photoIndex:1},
  {type:'catch',id:'leopard-grouper',photoIndex:2},
  {type:'catch',id:'giant-hawkfish',photoIndex:2},
