@@ -712,6 +712,20 @@ const FISH = [
     sourceName:'Smithsonian — Giant hawkfish',sourceUrl:'https://biogeodb.stri.si.edu/sftep/en/thefishes/species/1592'
   },
   {
+    id:'silky-shark',english:'Silky Shark',spanish:'Tiburón sedoso',
+    other:['Tiburón jaquetón','Sedoso','Aleta de cartón'],
+    category:'Sharks & Rays',scientific:'Carcharhinus falciformis',status:'reference',
+    statusNote:'Submitted as a Silky Shark; the individual in the photo has not been independently verified.',
+    shots:1,idPhoto:'photos/IMG_0155.jpeg',localPhotos:['photos/IMG_0155.jpeg'],
+    catchSlides:[{date:'December 4, 2026',method:'Kayak fishing',weight:'25 lbs',area:'Punta Chivato / nearby',angler:'Mark Fontenot',fishCount:1}],
+    shape:'slender',color:'silver',marking:'plain',tail:'forked',openWater:true,
+    features:['Streamlined gray-brown body with a pale underside','Long, curved pectoral fins','Small first dorsal fin positioned behind the rear tips of the pectoral fins','Very low second dorsal fin with an extended rear tip'],
+    similar:'Other requiem sharks, especially dusky sharks. Compare the position of the first dorsal fin and the extended rear tip of the second dorsal fin.',
+    catchDate:'December 4, 2026',dateNote:null,method:'Kayak fishing',lure:null,catchWeight:'25 lbs',
+    catchNote:'Mark Fontenot reported one 25 lb Silky Shark caught while kayak fishing near Punta Chivato on December 4, 2026.',
+    sourceName:'Smithsonian — Silky Shark',sourceUrl:'https://biogeodb.stri.si.edu/sftep/en/thefishes/species/93'
+  },
+  {
     id:'pacific-sharpnose-shark',english:'Pacific Sharpnose Shark',spanish:'Cazón bironche',
     other:['Pacific sharp-nosed shark','Cazón picudo del Pacífico','Tiburón cazón bironche'],
     category:'Sharks & Rays',scientific:'Rhizoprionodon longurio',status:'reference',
@@ -1027,6 +1041,8 @@ function sharePage(){
 
 /* Published additions, newest first. Add new IDs or catches to the front when publishing. */
 const RECENT_ADDITIONS = [
+ {type:'catch',id:'silky-shark'},
+ {type:'species',id:'silky-shark'},
  {type:'catch',id:'huachinango-pargo',photoIndex:1},
  {type:'catch',id:'yellowtail-jack',photoIndex:1},
  {type:'catch',id:'leopard-grouper',photoIndex:2},
