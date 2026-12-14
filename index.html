@@ -592,6 +592,20 @@ const CATEGORIES = [
 ];
 const FISH = [
   {
+    id:'pacific-golden-eyed-tilefish',english:'Pacific Golden-eyed Tilefish',spanish:'Conejo',
+    other:['Pacific Golden Eye Tilefish','Bighead Tilefish','Blanquillo','Blanquillo cabezón','Cabezón'],category:'Other Reef & Bottom Fish',
+    scientific:'Caulolatilus affinis',status:'reference',
+    statusNote:'Submitted as Pacific Golden Eye Tilefish. The large eye, pale silvery-pink body and long dorsal fin are consistent with Caulolatilus affinis, but this individual has not been independently verified to species.',
+    shots:1,idPhoto:'photos/IMG_0308.jpeg',localPhotos:['photos/IMG_0308.jpeg'],
+    catchSlides:[{date:'December 12, 2026',method:'Jigging',weight:'1 lb',lure:'Knife jig',area:'Punta Chivato / nearby',angler:'Mark Fontenot',fishCount:1}],
+    shape:'slender',color:'silver',marking:'plain',tail:'straight',openWater:false,
+    features:['Large rounded eye and broad head.','Pale silvery to pinkish body with a faint iridescent sheen.','Long continuous dorsal fin running down much of the back.','Relatively long pectoral fins and a blunt, slightly notched tail.','A yellowish marking may be visible near the eye in some specimens.'],
+    similar:'Ocean whitefish (Caulolatilus princeps) and other tilefish resemble this species. Compare head depth, eye markings, lateral-line scales and body shape.',
+    catchDate:'December 12, 2026',dateNote:null,method:'Jigging',lure:'Knife jig',catchWeight:'1 lb',
+    catchNote:'Mark Fontenot caught one Pacific Golden-eyed Tilefish on December 12, 2026, jigging with a knife jig near Punta Chivato.',
+    sourceName:'Smithsonian — Pacific Golden-eyed Tilefish',sourceUrl:'https://biogeodb.stri.si.edu/sftep/en/thefishes/species/1218'
+  },
+  {
     id:'striped-marlin',english:'Blue Marlin',spanish:'Marlín azul',
     other:['Marlin','Blue marlin','Marlin azul','Marlín'],category:'Dorado & Billfish',
     scientific:'Makaira nigricans',status:'reference',
@@ -1055,6 +1069,8 @@ function sharePage(){
 
 /* Published additions, newest first. Add new IDs or catches to the front when publishing. */
 const RECENT_ADDITIONS = [
+ {type:'catch',id:'pacific-golden-eyed-tilefish'},
+ {type:'species',id:'pacific-golden-eyed-tilefish'},
  {type:'catch',id:'striped-marlin'},
  {type:'species',id:'striped-marlin'},
  {type:'catch',id:'silky-shark'},
